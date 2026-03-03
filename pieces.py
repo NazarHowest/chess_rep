@@ -296,3 +296,5 @@ class King(BaseChessPiece):
             movement = BoardMovements.diagonally_forward_left(self.position, self.color, 1)
 
         super().move(movement)
+
+# added new features
